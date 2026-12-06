@@ -1,1 +1,1 @@
-media-strongly-reverse-strength.trycloudflare.com
+type-analyze-dash-grades.trycloudflare.com
